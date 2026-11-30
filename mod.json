@@ -1,0 +1,11 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "califormia.horizontal-scroll-in-editor",
+	"name": "Horizontal Scroll In Editor",
+	"version": "v1.0.0",
+	"developer": "Califormia",
+	"description": "Shift + scroll wheel scrolls horizontally in the editor. Coded with Claude"
+}
